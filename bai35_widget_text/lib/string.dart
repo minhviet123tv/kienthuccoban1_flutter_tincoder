@@ -1,0 +1,1 @@
+const String noiDungText = "Sáng 14/3, Thủ tướng Chính phủ Phạm Minh Chính và Phó Thủ tướng Lê Minh Khái đã chủ trì Hội nghị triển khai nhiệm vụ điều hành chính sách tiền tệ năm 2024 tập trung tháo gỡ khó khăn cho sản xuất kinh doanh, thúc đẩy tăng trưởng và ổn định kinh tế vĩ mô.";
